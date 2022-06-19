@@ -10,4 +10,5 @@ class Solution:
                 return [hash_table[target - n], i]
            
             hash_table[n] = i
-```python
+```
+![Explaination](https://i.imgur.com/HXXdt2V.png)
