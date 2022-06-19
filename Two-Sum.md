@@ -27,7 +27,7 @@ class Solution:
                 if nums[index_of_num2] == ans:
                     return [index_of_num1, index_of_num2]
 ```
-說明:
+說明:<br/>
 重點:range(index_of_num1+1, len(nums))<br/>
 如果num1從0開始，那num2就從1開始<br/>
 如果num1從1開始，那num2就從2開始<br/>
