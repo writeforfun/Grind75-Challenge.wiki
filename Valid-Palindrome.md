@@ -1,6 +1,6 @@
 ## Leetcode [Link](https://leetcode.com/problems/valid-palindrome/)
 
-### Solution1:
+### Solution1
 ```python
 class Solution:
     def isPalindrome(self, s: str) -> bool:
@@ -20,7 +20,7 @@ print(st == st.lower())
 >> True
 ```
 
-### Solution2:
+### Solution2
 ```python
 class Solution:
     def isPalindrome(self, s: str) -> bool:
