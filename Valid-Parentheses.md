@@ -44,7 +44,7 @@ class Solution:
         return len(stack) == 0
 ```
 
-Dictionary is more effective than list.
+Dictionary is more effective than list.<br/>
 Btw,
 ```python
 if len(stack) == 0:
