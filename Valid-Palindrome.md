@@ -7,11 +7,11 @@ class Solution:
         new_string = ''.join(char for char in s if char.isalnum()).lower()
         return new_string == new_string[::-1]
 ```
-說明: 
-先用isalnum()判斷是不是alphabet, number
+說明:<br/>
+先用isalnum()判斷是不是alphabet, number<br/>
 然後再判斷是不是回文
 
-備註:
+備註:<br/>
 如果是空格也沒差
 ```python
 st = " "
