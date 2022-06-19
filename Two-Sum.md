@@ -1,7 +1,7 @@
 [twoSum](https://leetcode.com/problems/two-sum/)
 
-
-    class Solution:
+```python
+class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         #apply hash table
         hash_table = {}
@@ -10,3 +10,4 @@
                 return [hash_table[target - n], i]
            
             hash_table[n] = i
+```python
