@@ -29,7 +29,11 @@ class Solution:
 ```
 說明:
 重點:range(index_of_num1+1, len(nums))
+
 如果num1從0開始，那num2就從1開始
+
 如果num1從1開始，那num2就從2開始
+
 如果num1從2開始，那num2就從3開始
+
 num2永遠在num1右邊！
