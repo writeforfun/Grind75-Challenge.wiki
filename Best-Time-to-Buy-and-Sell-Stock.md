@@ -16,6 +16,34 @@ Buy on day 2 (price = 1) and sell on day 5 (price = 6), profit = 6-1 = 5.
 Note that buying on day 2 and selling on day 1 is not allowed because you must buy before you sell.
 ```
 
+### Original Version
+```python
+class Solution:
+    def maxProfit(self, prices: List[int]) -> int:
+        max_profit = 0
+        min_purchase = prices[0]
+        for day2 in range(1, len(prices)):
+            if prices[day2] - min_purchase > max_profit:
+                max_profit = prices[day2] - min_purchase
+            if prices[day2] < min_purchase:
+                min_purchase = prices[day2]
+        
+        return max_profit
+```
+
+### Simplify Version
+```python
+class Solution:
+    def maxProfit(self, prices: List[int]) -> int:
+        max_profit = 0
+        min_purchase = prices[0]
+        for day2 in range(1, len(prices)):
+            max_profit = max(max_profit, prices[day2] - min_purchase)
+            min_purchase = min(min_purchase, prices[day2])
+            
+        return max_profit
+```
+
 **Example 2:**
 
 ```
