@@ -23,9 +23,9 @@ class Solution:
 1 <= nums.length <= 10^4
 ```
 長度是有可能為1的，所以要考慮left_index=right_index的情況<br/>
-因此**while left_index <= right_index:**這邊要加**=**<br/>
+因此**while left_index <= right_index:**這邊要加 **=** <br/>
 不會無限迴圈是因為while裡面有包含return可以直接跳出來<br/>
-下面那題的寫法就不能加=，不然會無限迴圈
+下面那題的寫法就不能加，不然會無限迴圈
 
 
 ## 278. First Bad Version [Link](https://leetcode.com/problems/first-bad-version/)
@@ -53,5 +53,5 @@ class Solution:
 1 <= bad <= n <= 2^31 - 1
 ```
 就算只有一個bad也會直接return left<br/>
-所以**while**那邊判斷不用加**=**<br/>
+所以**while**那邊判斷不用加 **=** <br/>
 相反的如果有加，可能會變成無限迴圈...
