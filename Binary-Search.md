@@ -20,7 +20,7 @@ class Solution:
 ```
 限制:
 ```
-1 <= nums.length <= 10 ^ 4
+1 <= nums.length <= 10^4
 ```
 長度是有可能為1的，所以要考慮left_index=right_index的情況<br/>
 因此**while left_index <= right_index:**這邊要加**=**<br/>
@@ -50,7 +50,7 @@ class Solution:
 ```
 限制:
 ```
-1 <= bad <= n <= $2^31 - 1$
+1 <= bad <= n <= 2^31 - 1
 ```
 就算只有一個bad也會直接return left<br/>
 所以**while**那邊判斷不用加**=**<br/>
