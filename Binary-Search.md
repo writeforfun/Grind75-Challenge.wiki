@@ -20,7 +20,7 @@ class Solution:
 ```
 限制:
 ```
-1 <= nums.length <= $10^4$
+1 <= nums.length <= 10^4^
 ```
 長度是有可能為1的，所以要考慮left_index=right_index的情況<br/>
 因此**while left_index <= right_index:**這邊要加**=**<br/>
